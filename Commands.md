@@ -11,4 +11,4 @@ Parenthesis `()` indicate a **required** permission
 `/crate give <player> <crate> [amount] (gachacrates.admin)` Give a player crate pulls  
 `/crate giveall <crate> [amount] (gachacrates.admin)` Give all online players crate pulls  
 `/crate take <player> <crate> [amount] (gachacrates.admin)` Take crate pulls from a player  
-`/crate check [player] (gachacrates.default)` Check pull balance (optionally from a player, requires gachacrates.admin)
+`/crate check [player] (gachacrates.default)` Check pull balance (optionally of another player, requires gachacrates.admin)
