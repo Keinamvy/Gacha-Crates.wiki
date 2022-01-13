@@ -2,7 +2,7 @@
 # Introduction
 Rewards are what gets generated whenever a player pulls from a crate. They contain information about any potential rewards (items/commands), the chance of dropping, and the item that gets displayed in GUIs to represent the reward.
 
-# Example Rewards
+# Examples
 ```
 Masters-Weaponset:
    Display-Item: "diamond_sword 1 sharpness:5 fire_aspect:2 unbreaking:3 looting:3 name:&eMaster's_Weaponset lore:&7Contains_1x_Master's_Sword|&7aand 1x Master's_Axe|&7&o50.00%_Chance"  
