@@ -1,4 +1,4 @@
-![](https://i.imgur.com/C8bVPZA.png)
+![](https://i.imgur.com/nNknj1m.png)
 # Introduction
 Rewards are what gets generated whenever a player pulls from a crate. They contain information about any potential rewards (items/commands), the chance of dropping, and the item that gets displayed in GUIs to represent the reward.
 
