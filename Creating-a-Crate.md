@@ -68,6 +68,7 @@ Normal:
       Pity: true
       Pity-Limit: 20
       Chance: 1
+      Insurance:true
       Display-Item: "red_stained_glass_pane name:&c&lC lore:&7Click_to_reveal_reward"
       Color:
         R: 255
@@ -77,6 +78,7 @@ Normal:
         Diamond-Pouch:
           Display-Item: "diamond 32"
           Chance: 100
+          Featured: true
           Items:
             - "diamond 32"
 ```
