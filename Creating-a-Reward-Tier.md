@@ -13,7 +13,7 @@ If this is not the case, some tiers may never get pulled while others may have a
 # Aesthetic Settings
 ### Display Item
 The display item is the item that represents the reward tier in GUI menus.  
-See [Creating an Item](https://github.com/Parse-exe/Gacha-Crates/wiki/Creating-an-Item) to learn the item syntax.
+See [Creating an Item](https://github.com/Keinamvy/Gacha-Crates/wiki/Creating-an-Item) to learn the item syntax.
 
 ### Color
 The color settings determine the color of the in-game particle animations for PHYSICAL type crates  

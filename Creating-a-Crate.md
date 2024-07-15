@@ -17,7 +17,7 @@ PHYSICAL type with 10 pulls. Notice how the thundercloud has grown bigger due to
 
 # Reward Tiers
 The other section titled "Reward-Tiers" should contain all reward tiers.  
-For information on how to create a reward tier visit [Creating a Reward Tier](https://github.com/Parse-exe/Gacha-Crates/wiki/Creating-a-Reward-Tier)
+For information on how to create a reward tier visit [Creating a Reward Tier](https://github.com/Keinamvy/Gacha-Crates/wiki/Creating-a-Reward-Tier)
 
 # Example Crate
 ```
